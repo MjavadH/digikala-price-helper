@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "قیمت‌یار دیجی‌کالا",
+  "version": "1.0.0",
+  "description": "در بازی «قیمت‌شناس» دیجی‌کالا، محصول مقابل را در خود دیجی‌کالا جست‌وجو می‌کند و ۳ نتیجه‌ی اول را در یک پنل شناور نشان می‌دهد.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.digikala.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
