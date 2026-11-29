@@ -2,6 +2,11 @@
 
 اکستنشن Chrome / Edge (Manifest V3) برای بازی «قیمت‌شناس» دیجی‌کالا.
 
+
+<img width="1763" height="805" alt="Screenshot_29-11-2026_175827_www digikala com" src="https://github.com/user-attachments/assets/426cb2d7-b789-44ea-8859-9fbeb19c4786" />
+
+
+
 ## نصب
 1. در مرورگر برو به `chrome://extensions` (یا `edge://extensions`)
 2. «Developer mode» را روشن کن
